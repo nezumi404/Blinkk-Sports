@@ -1,2 +1,0 @@
-# Blinkk-Sports
-Fitness Tracker
